@@ -8,6 +8,7 @@ systemctl disable gdm.service || true
 dnf5 install -y --allowerasing --skip-broken \
     @cosmic-desktop-environment \
     gnome-keyring-pam \
+    playerctl \
     xdg-user-dirs
 
 # =============================================================================
